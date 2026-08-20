@@ -1,0 +1,156 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  background: #0f0d14;
+  color: white;
+  font-weight: bold;
+}
+.hero {
+  height: 320px;
+  padding: 40px; ;
+  background: #18121f;
+}
+nav {
+  width: 1740px; 
+  margin: auto;
+  height: 30px;
+}
+.logo {
+  font-size: 25px;
+  font-weight: bolder;
+  color: #d56cff;
+}
+nav a {
+  color: #aaa;
+  font-size: 14px;
+  font-weight: bolder;
+  text-decoration: none;
+  margin-top: 7px;
+}
+nav a:hover {
+  color: #d56cff;
+}
+.hero-content {
+  width: 90%;
+  margin: 40px;
+}
+.small-title {
+  color: #d56cff;
+  font-size: 12px;
+  font-weight: bolder;
+  text-transform: uppercase;
+}
+.hero h1 {
+  font-size: 65px;
+  margin: 20px 0;
+  font-weight: bolder;
+}
+.hero h1 span {
+  color: #d56cff;
+}
+.hero-text {
+  width: 360px;
+  font-size: 17px;
+  font-weight: bolder;
+}
+main {
+  width: 70%;
+  max-width: 800px;
+  margin: auto;
+  padding: 80px 0;
+}
+.form-heading {
+  margin-bottom: 20px;
+}
+.form-heading p {
+  color: #d56cff;
+  font-size: 11px;
+  font-weight: bolder;
+  margin-bottom: 8px;
+}
+.form-heading h2 {
+  font-size: 28px;
+  font-weight: bolder;
+}
+form {
+  background: #19161f;
+  border: 1px solid #302b37;
+  border-radius: 18px;
+  padding: 30px;
+}
+label {
+  display: block;
+  color: #d05cff;
+  font-size: 12px;
+  margin-bottom: 8px;
+  font-weight: bolder;
+}
+input,
+select,
+textarea {
+  width: 100%;
+  background: #0f0d14;
+  border: 1px solid #302b37;
+  border-radius: 10px;
+  color: white;
+  padding: 14px;
+  margin-bottom: 22px;
+  font-size: 14px;
+  font-weight: bolder;
+}
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #d05cff;
+  outline: none;
+}
+textarea {
+  height: 150px;
+}
+#error-message {
+  color: #ff7474;
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 13px;
+}
+button {
+  width: 100%;
+  border: 0;
+  border-radius: 12px;
+  padding: 17px;
+  background: #d05cff;
+  color: white;
+  font-size: 16px;
+  font-weight: bolder;
+}
+button:hover {
+  background: #b947e6;
+}
+#success-message {
+  color: #7ee8b2;
+  text-align: center;
+  margin-top: 18px;
+  font-size: 14px;
+}
+footer {
+  text-align: center;
+  border-top: 1px solid #25212b;
+  padding: 35px 20px;
+  color: #66616d;
+  font-size: 12px;
+  font-weight: bolder;
+}
+footer strong {
+  display: block;
+  color: #d05cff;
+  font-size: 18px;
+  margin-top: 7px;
+  font-weight: bolder;
+}
+footer a {
+  color: #d05cff;
+  text-decoration: none;
+  margin-top: 8px;
+}

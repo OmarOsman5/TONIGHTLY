@@ -1,0 +1,260 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  background: #0f0d14;
+  color: white;
+  font-weight: bold;
+}
+.top-title {
+  min-height: 900px;
+  padding: 40px 7% ;
+  background: #18121f;
+  text-align: center;
+}
+nav {
+  width: 100%;;
+  margin: auto;
+  height: 60px;
+  text-align: center;
+}
+.logo {
+  font-size: 40px;
+  font-weight: bolder;
+  color: #d56cff;
+}
+.logo span {
+  color: #d56cff;
+}
+nav a {
+  color: #aaa;
+  font-size: 20px;
+  font-weight: bolder;
+  text-decoration: none;
+  margin-left: 40px;
+}
+nav a:hover {
+  color: #d56cff;
+}
+.titles {
+  width: 100%;
+  margin: 110px auto 0 ;
+  text-align: center;
+}
+.small-title {
+  color: #d56cff;
+  font-size: 18px;
+  font-weight: bolder;
+  text-transform: uppercase;
+}
+.top-title h1 {
+  font-size: 90px;
+  margin: 20px 0;
+  font-weight: bolder;
+}
+.top-title h1 span {
+  color: #d56cff;
+}
+.text {
+  color: #aaa;
+  width: 650px;
+  line-height: 1.6;
+  font-size: 24px;
+  margin:0 auto 55px;
+  font-weight: bolder;
+}
+.start-btn {
+  background: #d05cff;
+  color: white;
+  padding: 20px 35px;
+  border-radius: 12px;
+  font-size: 20px;
+  font-weight: bolder;
+  text-decoration: none;
+}
+.start-btn:hover {
+  background: #b947e6;
+}
+main {
+  width: 90%;
+  max-width: 1050px;
+  margin: auto;
+  padding: 80px 0;
+}
+.planner-section {
+  margin-bottom: 60px;
+}
+.section-heading {
+  margin-bottom: 25px;
+}
+.section-heading > span {
+  color: #55505d;
+  font-size: 14px;
+  margin-right: 15px;
+}
+.section-heading h2 {
+  font-size: 25px;
+  font-weight: bolder;
+}
+.section-heading p {
+  color: #d56cff;
+  font-size: 11px;
+  font-weight: bolder;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+}
+.options button {
+  background: #19161f;
+  border: 1px solid #302b37;
+  color: white;
+  padding: 14px 19px;
+  border-radius: 11px;
+  font-size: 14px;
+  margin: 5px;
+  font-weight: bolder;
+}
+.options button:hover {
+  background: #211c29;
+  border-color: #8d4bb0;
+}
+.options button.selected {
+  background: #d05cff;
+  border-color: #d05cff;
+}
+button {
+  color: white;
+  font-weight: bolder;
+}
+#error-message {
+  color: #ff7474;
+  text-align: center;
+  margin-bottom: 10px;
+}
+#generate-button {
+  width: 100%;
+  border: 0;
+  border-radius: 13px;
+  padding: 18px 25px;
+  background: #d05cff;
+  color: white;
+  font-size: 16px;
+  font-weight: bolder;
+}
+#generate-button:hover {
+  background: #b947e6;
+}
+#result {
+  display: none;
+  margin-top: 90px;
+}
+#result.show {
+  display: block;
+}
+.result-top {
+  text-align: center;
+  margin-bottom: 35px;
+}
+.result-top > p {
+  color: #d56cff;
+  font-size: 11px;
+  font-weight: bolder;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.result-top h2 {
+  font-size: 42px;
+  margin: 12px 0 8px;
+  font-weight: bolder;
+}
+.result-top span {
+  color: #8f8997;
+  font-size: 15px;
+  font-weight: bolder;
+}
+.cards {
+  display: flex;
+  justify-content: center;
+}
+.card {
+  width: 48%;
+  min-height: 160px;
+  margin: 1%;
+  background: #19161f;
+  border: 1px solid #302b37;
+  border-radius: 18px;
+  padding: 25px;
+}
+.card:hover {
+  border-color: #4b4253;
+}
+.card-icon {
+  width: 48px;
+  height: 48px;
+  padding-top: 12px;
+  text-align: center;
+  border-radius: 13px;
+  background: #292330;
+  font-size: 22px;
+}
+.card span {
+  color: #d05cff;
+  font-size: 10px;
+  font-weight: bolder;
+  text-transform: uppercase;
+}
+.card h3 {
+  font-size: 23px;
+  margin: 12px 0 8px;
+  font-weight: bolder;
+}
+.card p {
+  color: #918b99;
+  font-size: 14px;
+  font-weight: bolder;
+}
+.song-card .card-icon {
+  color: #7ee8b2;
+  background: #173126;
+}
+.song-card span {
+  color: #7ee8b2;
+}
+.snack-card .card-icon {
+  background: #33291d;
+}
+.tip .card-icon {
+  color: #e7a8ff;
+  background: #4b2858;
+}
+.tip span {
+  color: #e7a8ff;
+}
+#another-button {
+  margin: 28px auto 0;
+  padding: 13px 22px;
+  background: #0f0d14;
+  color: white;
+  border: 1px solid #403847;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: bolder;
+}
+#another-button:hover {
+  border-color: #d05cff;
+  color: #d05cff;
+}
+footer {
+  text-align: center;
+  border-top: 1px solid #25212b;
+  padding: 35px 20px;
+  color: #66616d;
+  font-size: 12px;
+  font-weight: bolder;
+}
+footer strong {
+  color: #d05cff;
+  font-size: 18px;
+  margin-top: 7px;
+  font-weight: bolder;
+}

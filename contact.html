@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Me - Tonightly</title>
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+<header class="hero">
+  <nav>
+    <div class="logo">TONIGHTLY</div>
+    <a href="C:\Users\OMAR OSMAN\Downloads\index.html">Back to Tonightly</a>
+  </nav>
+
+  <div class="hero-content">
+    <p class="small-title">Contact me</p>
+    <h1>Let's talk<br><span>about it</span></h1>
+    <p class="hero-text">
+      Found a problem or have an idea for Tonightly? contact me
+    </p>
+  </div>
+</header>
+
+<main>
+
+  <div class="form-heading">
+    <h2>Send me a message</h2>
+  </div>
+
+  <form id="contact-form">
+
+    <label>Your name</label>
+    <input type="text" id="name" placeholder="Enter your name">
+
+    <label>Email</label>
+    <input type="email" id="email" placeholder="Enter your email">
+
+    <label>Phone number</label>
+    <input type="text" id="phone" placeholder="Enter your phone number">
+
+    <label>What is this about?</label>
+    <select id="subject">
+      <option value="">Choose an option</option>
+      <option value="movie">🎬 Missing movie</option>
+      <option value="mood">😌 Missing mood</option>
+      <option value="song">♫ Missing song</option>
+      <option value="problem">🛠️ Website problem</option>
+      <option value="suggestion">💡 Suggestion</option>
+      <option value="other">❓ Other</option>
+    </select>
+    <label>Your message</label>
+    <textarea id="message" placeholder="Tell me what you think..."></textarea>
+    <p id="error-message"></p>
+    <button type="submit">Send message</button>
+    <p id="success-message"></p>
+
+  </form>
+</main>
+
+<footer>
+  <p>made for nights worth remembering</p>
+  <strong>TONIGHTLY.</strong>
+  <p>CS50 ITI project Omar Osman</p>
+  <p>
+    <a href="C:\Users\OMAR OSMAN\Downloads\index.html">Back to Tonightly</a>
+  </p>
+</footer>
+
+<script src="contact.js"></script>
+</body>
+</html>

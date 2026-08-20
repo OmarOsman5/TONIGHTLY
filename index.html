@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tonightly</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top-title">
+  <nav>
+    <div class="logo">TONIGHTLY</div>
+    <a href="#planner">Plan a night</a>
+  </nav>
+
+  <div class="titles">
+    <p class="small-title">Your night starts here</p>
+    <h1>What are you<br><span>in the mood for?</span></h1>
+    <p class="text">Tell us how you feel and we'll build the perfect movie night for you</p>
+    <a href="#planner" class="start-btn">Build my night </a>
+  </div>
+</header>
+
+<main id="planner">
+
+  <section class="planner-section">
+    <div class="section-heading">
+    <div>
+        <p>The vibe</p>
+        <h2>How are you feeling tonight?</h2>
+    </div>
+    </div>
+
+    <div class="options">
+      <button class="mood" data-mood="chill">😊 Chill</button>
+      <button class="mood" data-mood="hype">🔥 Hype</button>
+      <button class="mood" data-mood="funny">😂 Funny</button>
+      <button class="mood" data-mood="romantic">❤️ Romantic</button>
+      <button class="mood" data-mood="emotional">🥲 Emotional</button>
+      <button class="mood" data-mood="feelgood">🥰 Feel Good</button>
+      <button class="mood" data-mood="mysterious">🕵️ Mysterious</button>
+      <button class="mood" data-mood="spooky">👻 Spooky</button>
+      <button class="mood" data-mood="adventure">🎢 Adventure</button>
+      <button class="mood" data-mood="dark">🌑 Dark</button>
+      <button class="mood" data-mood="cozy">🛌 Cozy</button>
+      <button class="mood" data-mood="latenight">🌙 Late Night</button>
+    </div>
+  </section>
+
+  <section class="planner-section">
+    <div class="section-heading">
+    <div>
+        <p>The company</p>
+        <h2>Who's joining you?</h2>
+    </div>
+    </div>
+
+    <div class="options">
+      <button data-company="alone">🧍 Alone</button>
+      <button data-company="friends">👥 Friends</button>
+      <button data-company="partner">❤️ Partner</button>
+      <button data-company="family">👨‍👩‍👧 Family</button>
+    </div>
+  </section>
+
+  <section class="planner-section">
+    <div class="section-heading">
+    <div>
+       <p>The time</p>
+        <h2>How much time do you have?</h2>
+    </div>
+    </div>
+
+    <div class="options">
+      <button data-time="short">⚡ Under 90 min</button>
+      <button data-time="medium">🎬 90–120 min</button>
+      <button data-time="long">🍿 2+ hours</button>
+    </div>
+  </section>
+
+  <p id="error-message"></p>
+
+  <button id="generate-button">
+    <span>Build my night</span>
+  </button>
+
+  <section id="result">
+    <div class="result-top">
+      <p>Your tonightly pick</p>
+      <h2 id="result-title"></h2>
+      <span id="result-description"></span>
+    </div>
+
+    <div class="cards">
+    <div class="card movie-card">
+      <div class="card-icon">🎬</div>
+      <div>
+          <span>Movie</span>
+          <h3 id="movie-name"></h3>
+          <p id="movie-info"></p>
+      </div>
+      </div>
+
+      <div class="card song-card">
+      <div class="card-icon">🎧</div>
+       <div>
+          <span>One song</span>
+          <h3 id="song-name"></h3>
+          <p id="song-info"></p>
+      </div>
+      </div>
+
+      <div class="card snack-card">
+      <div class="card-icon">🍿</div>
+      <div>
+          <span>Snack</span>
+          <h3 id="snack-name"></h3>
+          <p id="snack-info"></p>
+      </div>
+      </div>
+
+    <div class="card tip">
+     <div class="card-icon">💡</div>
+     <div>
+          <span>Tonight's tip</span>
+          <h3 id="tip-title"></h3>
+          <p id="tip-info"></p>
+    </div>
+    </div>
+    </div>
+
+    <button id="another-button">🔄 Give me another</button>
+  </section>
+
+</main>
+
+<footer>
+  <p>made for nights worth remembering</p>
+  <strong>TONIGHTLY.</strong>
+  <p>CS50 ITI project Omar Osman</p>
+  <p>
+    <a href="C:\Users\OMAR OSMAN\JS\contact.html">Contact Me</a>
+  </p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
